@@ -2,9 +2,10 @@
 
 
 ## Get code
+Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project.
 ```bash
 
-# download the code from Github (`git` required)
+# download the code from Github
 git clone git@github.com:mapic/kart-og-medvirkning.git
 
 ```
