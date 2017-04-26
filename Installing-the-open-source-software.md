@@ -7,10 +7,11 @@
 git clone git@github.com:mapic/kart-og-medvirkning.git
 
 ```
-## Install requirements
+## Install requirements for this project
 ```bash
 
 # run install script
-./install.sh
+cd docker
+./install-dependencies.sh
 
 ```
