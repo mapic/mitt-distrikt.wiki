@@ -13,7 +13,12 @@ This project is designed to run on Ubuntu 16.04. It will work on other platforms
 
 To run this project on another platform, simply install Docker, NodeJS and the other requirements to your platform listed in the [install script](https://github.com/mapic/kart-og-medvirkning/blob/master/docker/install-requirements.sh).
 
-#### Automatically install requirements for this project on Ubuntu
+### Requirements
+- Docker & Docker Compose
+- NodeJS
+- Certbot
+
+### Automatically install requirements
 ```bash
 
 # run install script
