@@ -2,7 +2,7 @@
 
 
 ## Get code
-Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project.
+Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project:
 ```bash
 
 # download the code from Github
