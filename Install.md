@@ -25,7 +25,7 @@ cd kart-og-medvirkning
 
 ```
 ## Install the requirements
-This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04.
+This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04 (and probably won't work on anything but Ubuntu).
 
 #### Automatically install requirements
 ```bash
