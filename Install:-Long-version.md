@@ -1,0 +1,69 @@
+
+# Long version
+## 1. Get code
+Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project:
+```bash
+
+# download the code from Github
+git clone git@github.com:mapic/kart-og-medvirkning.git
+cd kart-og-medvirkning
+
+```
+## 2. Install requirements
+This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04.
+
+### Automatically install requirements
+```bash
+
+# On Ubuntu 16.04
+cd install
+./install-requirements.sh
+
+```
+
+### Manually install requirements:
+To run this project on another operating system, simply manually install these dependencies:  
+- [Docker](https://docs.docker.com/engine/installation/)
+- [Docker Compose](https://docs.docker.com/compose/install/)
+- [NodeJS](https://nodejs.org/en/download/)
+- [Certbot](https://certbot.eff.org/)
+
+
+## 3. Create SSL certificates
+You need two domains. Both should have an `A record` pointing to your webserver's IP. Run the command below to automatically create SSL certificates. (The port `443` needs to be available on your server.)
+```bash
+cd install
+./create-ssl.sh example.com blog.example.com your@email.com
+```
+
+## 4. Configure 
+### Configure your domain automatically
+```bash
+cd install
+./edit-config.sh example.com blog.example.com
+```
+
+### Configure your domain manually
+You need two domains for this project, both of which can point to the same IP: One root level domain for the webserver ([example.com](example.com)) and one subdomain for the Wordpress blog ([blog.example.com](blog.example.com)). 
+
+1. Set the DNS `A record` of both domains to your server's IP.
+2. Edit the [nginx.conf](https://github.com/mapic/kart-og-medvirkning/blob/master/config/nginx.conf) file and replace the domain names in these blocks:
+```yml
+############################################
+# replace with your domain name
+############################################
+server_name                     example.com;
+############################################
+```
+
+## 5. Build images
+```bash
+cd install
+./build-images.sh
+```
+
+## 6. Start server
+In root folder of the project, run:
+```bash
+./restart-containers.sh
+```
