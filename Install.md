@@ -47,21 +47,19 @@ To run this project on another platform, simply install Docker, NodeJS and the o
 
 
 ## Configure 
-### Install on custom domain
-All you need to do to get the `nginx` configuration to work, is to replace the domain names in the config file with your own.
+### Configure your domain
+You need two domains for this project, both of which can point to the same IP: One root level domain for the webserver (`example.com`) and one subdomain for the Wordpress blog (`blog.example.com`). 
 
-
-Edit the [nginx.conf](https://github.com/mapic/kart-og-medvirkning/blob/master/config/nginx.conf) file and replace the domain names in these blocks:
+1. Set the DNS `A record` of both domains to your server's IP.
+2. Edit the [nginx.conf](https://github.com/mapic/kart-og-medvirkning/blob/master/config/nginx.conf) file and replace the domain names in these blocks:
 ```yml
 ############################################
 # replace with your domain name
 ############################################
-server_name                 blog.meon.io;
+server_name                     example.com;
 ############################################
 
 ```
-
-There are two different domains, which should point to the same IP. You need to add an `A` record for this in your DNS.
 
 ## Start server
 In root folder of the project, run:
