@@ -42,7 +42,7 @@ cd docker
 - [NodeJS](https://nodejs.org/en/download/)
 - [Certbot](https://certbot.eff.org/)
 
-To run this project on another platform, simply install the requirements listed above to your operating system.
+To run this project on another operating system, simply manually install the requirements listed above.
 
 
 
