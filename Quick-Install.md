@@ -1,4 +1,3 @@
-# Short version
 Tested on Ubuntu 16.04. You need to point two domains to your IP, and use them in the `install.sh` command below.
 ```bash
 # download and install
