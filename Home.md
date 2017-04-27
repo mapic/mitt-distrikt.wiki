@@ -4,3 +4,6 @@
 # Kart- og medvirkningsapp
 
 Åpen kildekode prosjekt for Lier kommune.
+
+# Installasjon
+Se [Install](https://github.com/mapic/kart-og-medvirkning/wiki/Install) for instruksjoner.
