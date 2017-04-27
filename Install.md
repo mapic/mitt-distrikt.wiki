@@ -1,4 +1,4 @@
-# Quick Install
+# Short version
 Tested on Ubuntu 16.04. You need to point two domains to your IP, and use them in the `install.sh` command below.
 ```bash
 # download and install
@@ -12,9 +12,9 @@ cd kart-og-medvirkning/install
 ./restart-containers.sh
 ```
 
-If this doesn't work, see the manual install below.
+If this doesn't work, see below.
 
-# Manual Install
+# Long version
 ## Get the code
 Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project:
 ```bash
