@@ -58,3 +58,9 @@ server_name                 blog.meon.io;
 ```
 
 There are two different domains, which should point to the same IP. You need to add an `A` record for this in your DNS.
+
+## Start server
+In root folder of the project, run:
+```bash
+./restart-containers.sh
+```
