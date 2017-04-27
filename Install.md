@@ -48,7 +48,7 @@ To run this project on another platform, simply install Docker, NodeJS and the o
 
 ## Configure 
 ### Configure your domain
-You need two domains for this project, both of which can point to the same IP: One root level domain for the webserver (`example.com`) and one subdomain for the Wordpress blog (`blog.example.com`). 
+You need two domains for this project, both of which can point to the same IP: One root level domain for the webserver ([example.com](example.com)) and one subdomain for the Wordpress blog ([blog.example.com](blog.example.com)). 
 
 1. Set the DNS `A record` of both domains to your server's IP.
 2. Edit the [nginx.conf](https://github.com/mapic/kart-og-medvirkning/blob/master/config/nginx.conf) file and replace the domain names in these blocks:
