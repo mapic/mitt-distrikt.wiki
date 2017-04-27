@@ -10,7 +10,7 @@ cd kart-og-medvirkning
 ## Install the requirements
 This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04.
 
-### Automatically install requirements
+#### Automatically install requirements
 ```bash
 
 # On Ubuntu 16.04
@@ -19,7 +19,7 @@ cd install
 
 ```
 
-### Manually install requirements:
+#### Manually install requirements:
 To run this project on another operating system, simply manually install these dependencies:  
 - [Docker](https://docs.docker.com/engine/installation/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
@@ -35,13 +35,13 @@ cd install
 ```
 
 ## Configure 
-### Configure your domain automatically
+#### Configure your domain automatically
 ```bash
 cd install
 ./edit-config.sh example.com blog.example.com
 ```
 
-### Configure your domain manually
+#### Configure your domain manually
 You need two domains for this project, both of which can point to the same IP: One root level domain for the webserver ([example.com](example.com)) and one subdomain for the Wordpress blog ([blog.example.com](blog.example.com)). 
 
 1. Set the DNS `A record` of both domains to your server's IP.
