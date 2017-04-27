@@ -25,7 +25,7 @@ cd kart-og-medvirkning
 
 ```
 ## Install requirements
-This project is designed to run on Ubuntu 16.04. It will work on other platforms as well, but the automatic install script has only been tested on Ubuntu 16.04.
+This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04.
 
 ### Automatically install requirements
 ```bash
@@ -42,7 +42,7 @@ cd docker
 - [NodeJS](https://nodejs.org/en/download/)
 - [Certbot](https://certbot.eff.org/)
 
-To run this project on another platform, simply install the requirements listed above to your platform.
+To run this project on another platform, simply install the requirements listed above to your operating system.
 
 
 
