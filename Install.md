@@ -58,8 +58,8 @@ You need two domains for this project, both of which can point to the same IP: O
 ############################################
 server_name                     example.com;
 ############################################
-
 ```
+3. That's all!
 
 ## Start server
 In root folder of the project, run:
