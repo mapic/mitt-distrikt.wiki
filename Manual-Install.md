@@ -1,4 +1,4 @@
-## Get code
+## Get the code
 Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project:
 ```bash
 
@@ -7,7 +7,7 @@ git clone git@github.com:mapic/kart-og-medvirkning.git
 cd kart-og-medvirkning
 
 ```
-## Install requirements
+## Install the requirements
 This project is designed to run on Ubuntu 16.04. It will work on other operating system (like Windows or OSX) as well, but the automatic install script has only been tested on Ubuntu 16.04.
 
 ### Automatically install requirements
