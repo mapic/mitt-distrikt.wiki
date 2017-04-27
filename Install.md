@@ -24,14 +24,7 @@ git clone git@github.com:mapic/kart-og-medvirkning.git
 
 ```
 ## Install requirements
-This project is designed to run on Ubuntu 16.04. It will work on other platforms as well, but the install script is made for Ubuntu 16.04. 
-
-To run this project on another platform, simply install Docker, NodeJS and the other requirements to your platform listed in the [install script](https://github.com/mapic/kart-og-medvirkning/blob/master/docker/install-requirements.sh).
-
-### Requirements
-- Docker & Docker Compose
-- NodeJS
-- Certbot
+This project is designed to run on Ubuntu 16.04. It will work on other platforms as well, but the automatic install script has only been tested on Ubuntu 16.04.
 
 ### Automatically install requirements
 ```bash
@@ -41,6 +34,17 @@ cd docker
 ./install-requirements.sh
 
 ```
+
+### Manually install requirements:
+- Docker & Docker Compose
+- NodeJS
+- Certbot
+
+To run this project on another platform, simply install Docker, NodeJS and the other requirements listed in the [install script](https://github.com/mapic/kart-og-medvirkning/blob/master/docker/install-requirements.sh) to your platform.
+
+
+
+
 
 ## Configure 
 ### Install on custom domain
