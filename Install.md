@@ -1,4 +1,20 @@
+# Short version
+```bash
+# download and install
+git clone git@github.com:mapic/kart-og-medvirkning.git
+cd kart-og-medvirkning
+cd docker
+./install-requirements.sh
+cd ..
 
+# edit nginx.conf and add your domain where indicated
+nano config/nginx.conf 
+
+# start server
+./restart-containers.sh
+```
+
+# Long version
 ## Get code
 Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and clone the project:
 ```bash
@@ -22,7 +38,7 @@ To run this project on another platform, simply install Docker, NodeJS and the o
 
 # run install script
 cd docker
-./install-dependencies.sh
+./install-requirements.sh
 
 ```
 
