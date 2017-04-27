@@ -11,4 +11,4 @@ cd kart-og-medvirkning/install
 ./restart-containers.sh
 ```
 
-If this doesn't work, see the "Install: Long version"
+If this doesn't work, see the [Manual Install](https://github.com/mapic/kart-og-medvirkning/wiki/Manual-Install)
