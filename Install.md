@@ -4,7 +4,7 @@
 git clone git@github.com:mapic/kart-og-medvirkning.git
 cd kart-og-medvirkning
 cd docker
-./install-requirements.sh
+./install-requirements.sh # tested with Ubuntu 16.04
 cd ..
 
 # edit nginx.conf and add your domain where indicated
