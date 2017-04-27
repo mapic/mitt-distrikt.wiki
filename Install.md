@@ -37,12 +37,12 @@ cd docker
 ```
 
 ### Manually install requirements:
+To run this project on another operating system, simply manually install these dependencies:  
 - [Docker](https://docs.docker.com/engine/installation/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 - [NodeJS](https://nodejs.org/en/download/)
 - [Certbot](https://certbot.eff.org/)
 
-To run this project on another operating system, simply manually install the requirements listed above.
 
 
 
