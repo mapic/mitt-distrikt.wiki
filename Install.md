@@ -1,14 +1,12 @@
 # Short version
+Tested on Ubuntu 16.04. You need to point two domains to your IP, and use them in the `install.sh` command below.
 ```bash
 # download and install
 git clone git@github.com:mapic/kart-og-medvirkning.git
-cd kart-og-medvirkning
-cd docker
-./install-requirements.sh # tested with Ubuntu 16.04
-cd ..
+cd kart-og-medvirkning/install
 
-# edit nginx.conf and add your domain where indicated
-nano config/nginx.conf 
+# install everything. include your domain names and email
+./install.sh example.com blog.example.com your@email.com
 
 # start server
 ./restart-containers.sh
