@@ -71,11 +71,6 @@ server_name                     example.com;
 ############################################
 ```
 
-## Build images
-```bash
-cd install
-./build-images.sh
-```
 
 ## Start server
 In root folder of the project, run:
