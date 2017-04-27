@@ -21,6 +21,7 @@ Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and
 
 # download the code from Github
 git clone git@github.com:mapic/kart-og-medvirkning.git
+cd kart-og-medvirkning
 
 ```
 ## Install requirements
