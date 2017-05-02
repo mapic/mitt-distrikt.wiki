@@ -1,4 +1,4 @@
-### Security
+### Node packages
 To run general security check on Node packages, do: 
 ```bash 
 # Node Security Project
