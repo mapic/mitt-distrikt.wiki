@@ -1,5 +1,5 @@
 ### Node packages
-To run general security check on Node packages, do: 
+To run security checks on Node packages, do: 
 ```bash 
 # Node Security Project
 sudo npm i nsp -g
