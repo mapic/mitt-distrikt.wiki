@@ -19,7 +19,7 @@ h2.page-title {
 	display: none;
 } 
 .site-info {
-        display: none;
+	display: none;
 }
 
 .site-branding {
@@ -35,7 +35,7 @@ h2.page-title {
 }
 
 svg.icon.icon-thumb-tack {
-        display: none;
+	display: none;
 }
 
 .site-footer {
