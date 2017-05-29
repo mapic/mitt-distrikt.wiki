@@ -4,3 +4,6 @@
 
 ## Installasjon
 Se [Install](https://github.com/mapic/kart-og-medvirkning/wiki/Install) for instruksjoner.
+
+## Bruksanvisning
+Se [Bruksanvisning for admin](https://github.com/mapic/kart-og-medvirkning/wiki/Bruksanvisning-for-admin) for administrasjon.
