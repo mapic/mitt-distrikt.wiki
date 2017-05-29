@@ -78,7 +78,7 @@ In root folder of the project, run:
 ./restart-containers.sh
 ```
 
-### Node packages
+## Security
 To run security checks on Node packages, do: 
 ```bash 
 # Node Security Project
