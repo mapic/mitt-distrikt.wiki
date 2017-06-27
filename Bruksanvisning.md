@@ -3,8 +3,19 @@ Enten gå til [https://mittlier.no/admin](https://mittlier.no/admin) direkte, el
 
 Logg inn med email og passord som du har fått oppgitt. Du må logge inn på nytt for hver gang, så det kan være lurt å lagre passordet i nettleseren hvis du blir spurt om det.
 
-# Innhold
-Admin-siden har de samme tre sidene som appen: INFO, KART, MEDIA. 
+## Kart
+Tabellen over forslag viser følgende:
+1. Trykk her for å se på kart hvor forslaget ble lagt inn.
+2. Trykk her for å se bildet som ble lagt ved.
+3. Trykk her for å slette et innlegg.
+4. Bruk Søk og Vis for å filtrere og vise flere innlegg per side.
+5. Trykk på Dato (eller andre kolonne-titler) for å sortere.
+
+![screen shot 2017-05-29 at 13 21 15](https://cloud.githubusercontent.com/assets/2197944/26549658/fa43f8b6-4471-11e7-89d2-03fa4363438d.jpg)
+
+
+## Media
+Her kan du legge inn søkeord for Instagram og Twitter.
 
 ## Info
 Wordpress må åpnes i et eget vindu, så trykk på linken "Logg inn til Wordpress". Du må der logge inn med brukernavn og passord (ikke samme som til admin-siden), som du også har fått oppgitt på email.
@@ -31,17 +42,3 @@ Når du så lager ny bruker, må du sørge for at "Rolle" er satt til Editor (hv
 <img width="354" alt="screen shot 2017-05-29 at 13 19 59" src="https://cloud.githubusercontent.com/assets/2197944/26549562/89cf6502-4471-11e7-977c-da7e2810ba1d.png">
 
 
-
-## Kart
-Tabellen over forslag viser følgende:
-1. Trykk her for å se på kart hvor forslaget ble lagt inn.
-2. Trykk her for å se bildet som ble lagt ved.
-3. Trykk her for å slette et innlegg.
-4. Bruk Søk og Vis for å filtrere og vise flere innlegg per side.
-5. Trykk på Dato (eller andre kolonne-titler) for å sortere.
-
-![screen shot 2017-05-29 at 13 21 15](https://cloud.githubusercontent.com/assets/2197944/26549658/fa43f8b6-4471-11e7-89d2-03fa4363438d.jpg)
-
-
-## Media
-Her kan du legge inn søkeord for Instagram og Twitter.
