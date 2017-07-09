@@ -1,11 +1,11 @@
 # Hvordan bruke Admin-siden til MittDistrikt
 Denne guiden inneholder:
 1. [Innlogging til admin-siden](#innlogging-til-admin-siden)
-2. [Hvordan lese og redigere forslag](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-lese-og-redigere-forslag)
-3. [Hvordan eksportere forslag](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-eksportere-forslag)
-4. [Hvordan sette søkeord for sosiale medier strømmen](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-sette-s%C3%B8keord-for-sosial-medier-str%C3%B8mmen)
-5. [Hvordan filtrere sosiale medier poster](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-filtrere-sosiale-medier-poster)
-6. [Hvordan lage og redigere blogg-innlegg](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-lage-og-redigere-blogg-innlegg)
+2. [Hvordan lese og redigere forslag](#hvordan-lese-og-redigere-forslag)
+3. [Hvordan eksportere forslag](#hvordan-eksportere-forslag)
+4. [Hvordan sette søkeord for sosiale medier strømmen](#hvordan-sette-s%C3%B8keord-for-sosial-medier-str%C3%B8mmen)
+5. [Hvordan filtrere sosiale medier poster](#hvordan-filtrere-sosiale-medier-poster)
+6. [Hvordan lage og redigere blogg-innlegg](#hvordan-lage-og-redigere-blogg-innlegg)
 
 ---
 
