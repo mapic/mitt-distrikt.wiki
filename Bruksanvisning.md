@@ -32,10 +32,15 @@ Trykk på "Eksportér"-knappen øverst til høyre på Kart-siden på admin-side
 ## Hvordan sette søkeord for sosial medier strømmen
 Trykk på "Media" fanen øverst. 
 
-Her kan du legge inn søkeord for 
+1. Her kan du legge inn søkeord for hvilke poster som skal trekkes inn. 
+
+![screen shot 2017-07-09 at 14 20 44](https://user-images.githubusercontent.com/2197944/27993876-1a80cb94-64b2-11e7-9a04-c2cca7cecdf1.jpg)
+
 
 ## Hvordan filtrere sosiale medier poster
 Hvis det dukker opp poster i sosiale medier som ikke er akseptable, kan disse filtreres ut på "Media" siden. Trykk på "checkboxen" ved siden av innlegget for å filtrere bort.
+
+Se (2) i bildet over.
 
 ## Hvordan lage og redigere blogg-innlegg
 Trykk på "Info" fanen øverst.
