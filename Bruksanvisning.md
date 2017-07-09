@@ -1,9 +1,22 @@
-# Tilgang
+# Hvordan bruke Admin-siden til MittDistrikt
+Denne guiden inneholder:
+1. [Innlogging til admin-siden](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#innlogging-til-admin-siden)
+2. [Hvordan lese og redigere forslag](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-lese-og-redigere-forslag)
+3. [Hvordan eksportere forslag](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-eksportere-forslag)
+4. [Hvordan sette søkeord for sosiale medier strømmen](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-sette-s%C3%B8keord-for-sosial-medier-str%C3%B8mmen)
+5. [Hvordan filtrere sosiale medier poster](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-filtrere-sosiale-medier-poster)
+6. [Hvordan lage og redigere blogg-innlegg](https://github.com/mapic/mitt-distrikt/wiki/Bruksanvisning/#hvordan-lage-og-redigere-blogg-innlegg)
+
+---
+
+## Innlogging til admin-siden
 Enten gå til [https://mittlier.no/admin](https://mittlier.no/admin) direkte, eller trykk på "Logg inn" linken nederst i høyre hjørnet på INFO siden. (Denne linken er kun tilgjengelig på desktop.)
 
 Logg inn med email og passord som du har fått oppgitt. Du må logge inn på nytt for hver gang, så det kan være lurt å lagre passordet i nettleseren hvis du blir spurt om det.
 
-## Kart
+## Hvordan lese og redigere forslag
+Trykk på "Kart"-fanen øverst på siden.
+
 Tabellen over forslag viser følgende:
 1. Trykk her for å se på kart hvor forslaget ble lagt inn.
 2. Trykk her for å se bildet som ble lagt ved.
@@ -13,11 +26,20 @@ Tabellen over forslag viser følgende:
 
 ![screen shot 2017-05-29 at 13 21 15](https://cloud.githubusercontent.com/assets/2197944/26549658/fa43f8b6-4471-11e7-89d2-03fa4363438d.jpg)
 
+## Hvordan eksportere forslag
+Trykk på "Eksportér"-knappen øverst til høyre på Kart-siden på admin-siden.
 
-## Media
-Her kan du legge inn søkeord for Instagram og Twitter.
+## Hvordan sette søkeord for sosial medier strømmen
+Trykk på "Media" fanen øverst. 
 
-## Info
+Her kan du legge inn søkeord for 
+
+## Hvordan filtrere sosiale medier poster
+Hvis det dukker opp poster i sosiale medier som ikke er akseptable, kan disse filtreres ut på "Media" siden. Trykk på "checkboxen" ved siden av innlegget for å filtrere bort.
+
+## Hvordan lage og redigere blogg-innlegg
+Trykk på "Info" fanen øverst.
+
 Wordpress må åpnes i et eget vindu, så trykk på linken "Logg inn til Wordpress". Du må der logge inn med brukernavn og passord (ikke samme som til admin-siden), som du også har fått oppgitt på email.
 
 
@@ -32,7 +54,7 @@ Innlegget som er merket som "Sticky" eller "Klebrig" er innlegget som alltid vil
 
 <img width="618" alt="screen shot 2017-05-29 at 13 15 30" src="https://cloud.githubusercontent.com/assets/2197944/26549446/fdfc45f4-4470-11e7-9523-f3bb045820c5.png">
 
-#### Users
+#### Brukere
 Du kan også lage nye brukerkontoer til Wordpress, slik at flere kan redigere innlegg. (Dette er IKKE den samme login som til MittLier Admin siden.) 
 
 Trykk på "Users" i menyen til venstre, så "Add new" knappen øverst.  
