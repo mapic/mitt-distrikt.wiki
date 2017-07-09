@@ -2,8 +2,8 @@
 Tested on Ubuntu 16.04. You need to point two domains to your IP, and use them in the `install.sh` command below.
 ```bash
 # download and install
-git clone git@github.com:mapic/kart-og-medvirkning.git
-cd kart-og-medvirkning/install
+git clone git@github.com:mapic/mitt-distrikt.git
+cd mitt-distrikt/install
 
 # install everything. include your domain names and email
 ./install.sh example.com blog.example.com your@email.com
@@ -20,8 +20,8 @@ Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and
 ```bash
 
 # download the code from Github
-git clone git@github.com:mapic/kart-og-medvirkning.git
-cd kart-og-medvirkning
+git clone git@github.com:mapic/mitt-distrikt.git
+cd mitt-distrikt
 
 ```
 ## Install the requirements
