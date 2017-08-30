@@ -2,10 +2,11 @@
 Denne guiden inneholder:
 1. [Innlogging til admin-siden](#innlogging-til-admin-siden)
 2. [Hvordan lese og redigere forslag](#hvordan-lese-og-redigere-forslag)
-3. [Hvordan eksportere forslag](#hvordan-eksportere-forslag)
-4. [Hvordan sette søkeord for sosiale medier strømmen](#hvordan-sette-s%C3%B8keord-for-sosial-medier-str%C3%B8mmen)
-5. [Hvordan filtrere sosiale medier poster](#hvordan-filtrere-sosiale-medier-poster)
-6. [Hvordan lage og redigere blogg-innlegg](#hvordan-lage-og-redigere-blogg-innlegg)
+3. [Hvordan sette "tags"](#hvordan-sette-tags)
+4. [Hvordan eksportere forslag](#hvordan-eksportere-forslag)
+5. [Hvordan sette søkeord for sosiale medier strømmen](#hvordan-sette-s%C3%B8keord-for-sosial-medier-str%C3%B8mmen)
+6. [Hvordan filtrere sosiale medier poster](#hvordan-filtrere-sosiale-medier-poster)
+7. [Hvordan lage og redigere blogg-innlegg](#hvordan-lage-og-redigere-blogg-innlegg)
 
 ---
 
@@ -25,6 +26,19 @@ Tabellen over forslag viser følgende:
 5. Trykk på Dato (eller andre kolonne-titler) for å sortere.
 
 ![screen shot 2017-05-29 at 13 21 15](https://cloud.githubusercontent.com/assets/2197944/26549658/fa43f8b6-4471-11e7-89d2-03fa4363438d.jpg)
+
+## Hvordan sette tags
+Øverst på admin-siden ser du en tekstboks hvor man kan fylle inn "tags": 
+<img width="412" alt="screen shot 2017-08-30 at 20 35 07" src="https://user-images.githubusercontent.com/2197944/29888926-c8448912-8dc2-11e7-9f2b-8cddd54aee5c.png">
+
+Dette er for å bestemme hvilke tags som skal være tilgjengelig på forsiden:
+<img width="141" alt="screen shot 2017-08-30 at 20 36 24" src="https://user-images.githubusercontent.com/2197944/29888966-e8adf526-8dc2-11e7-82dc-9844a50c51fb.png">
+
+Man kan enkelt lage nye tags ved å:
+1. Legge inn et nytt ord i tag-lista (separert med komma).
+2. Gå til siden på https://mittlier.no/tag/DinNyeTag.
+
+Forlag som blir lagt inn der, vil bli tilgjengelig for alle gjennom menyen i hjørnet. De vil også merkes separat i listen over forslag på admin-siden.
 
 ## Hvordan eksportere forslag
 Trykk på "Eksportér"-knappen øverst til høyre på Kart-siden på admin-siden.
