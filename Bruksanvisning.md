@@ -36,7 +36,7 @@ Dette er for å bestemme hvilke tags som skal være tilgjengelig på forsiden:
 
 Man kan enkelt lage nye tags ved å:
 1. Legge inn et nytt ord i tag-lista (separert med komma).
-2. Gå til siden på https://mittlier.no/tag/DinNyeTag.
+2. Gå til siden på https://mittlier.no/tag/DinNyeTag. (Legg merke til at tags er ikke case-sensitive, dvs. UKS og uks og UkS er tilsvarende verdier.)
 
 Forlag som blir lagt inn der, vil bli tilgjengelig for alle gjennom menyen i hjørnet. De vil også merkes separat i listen over forslag på admin-siden.
 
